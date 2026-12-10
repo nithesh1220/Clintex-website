@@ -1,0 +1,6 @@
+{
+  "name": "Meridian Systems — Full-Stack Software Engineering Studio",
+  "description": "Full-stack software development studio showcasing services, engineering case studies, client testimonials, an interactive custom project quote builder, and a live-rendered 3D architectural backdrop.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
